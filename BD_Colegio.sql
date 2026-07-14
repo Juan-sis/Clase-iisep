@@ -1,2 +1,0 @@
-CREATE DATABASE BD_Colegio;
-USE BD_Colegio;
