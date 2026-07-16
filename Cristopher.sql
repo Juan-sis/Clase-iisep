@@ -1,0 +1,4 @@
+CREATE TABLE Cristopher (
+	ID INT PRIMARY KEY,
+	Cristopher VARCHAR(50)
+);
